@@ -1,6 +1,6 @@
 # VCR-PIMMs
 
-View-Controller-Routing, Presenter-Interactor-Manager-Model
+View-Controller-Routing, Presenter-Interactor-Manager-Model<br>
 (our architecture design at flypay 😁)
 
 ![](VCR-PIMMs/7D00BF7D-4DF8-4708-937C-3638FCC69AA1.png)
@@ -39,15 +39,14 @@ Also performed parsing and caching of data.
 - - - -
 
 ### Pros
-✓ Business logic is highly testable
-✓ Routing is decoupled from UI and business logic
+✓ Business logic is highly testable<br>
+✓ Routing is decoupled from UI and business logic<br>
 ✓ Business logic doesn't need to import UIKit (existed in a cross platform framework)
 
 ### Cons
-✗ Lots of boiler plate (we wrote many Xcode/Android Studio templates)
-✗ No scoping for managers (our manager classes were effectively singletons without global access)
+✗ Lots of boiler plate (we wrote many Xcode/Android Studio templates)<br>
+✗ No scoping for managers (our manager classes were effectively singletons without global access)<br>
 ✗ Routing was over-architected and painful to use
 
 ### My Opinion
 We wouldn't want to use this as it's not designed for our purpose, but it's an example of how you can adapt common architectures such as VIPER to suite your own needs.
-
