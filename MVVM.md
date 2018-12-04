@@ -29,18 +29,18 @@ More commonly, however, is to use a ReactiveX framework. This pattern combines t
 - - - -
 
 ### Pros
-✓ More testable than MVP
-✓ Still easy to use although some understanding of bindings is required
-✓ Better separation of concerns 
+✓ More testable than MVP<br>
+✓ Still easy to use although some understanding of bindings is required<br>
+✓ Better separation of concerns <br>
 ✓ Bindings mean you write less code
 
 ### Cons
-✗ Still suffers from a disorganised business logic component
-✗ Scope of the business logic still determined by the UI
+✗ Still suffers from a disorganised business logic component<br>
+✗ Scope of the business logic still determined by the UI<br>
 ✗ Still no input on routing
 
 ### My opinion
-This is the most clean of the MV* architectures and is very popular at the moment. It's got good separation of concerns and is easy to test.
+This is the most clean of the MV* architectures and is very popular at the moment. It's got good separation of concerns and is easy to test.<br>
 I'm a fan of it 😄
 
 ReactiveX frameworks are **not** a requirement so don't let that put you off, however using them can help simplify the code.
