@@ -12,29 +12,29 @@ This is a simple to use pattern that many iOS developers will already be familia
 * This is seen in the Fora app codebase
 
 #### Model
-Refers to the 
+Refers to the model objects<br>
 Platform independent - doesn't extend any iOS/Android class
 
 #### View
-This refers to UIView subclasses in iOS
+This refers to UIView subclasses in iOS<br>
 This refers to Activities, Fragments and Views on Android
 
 #### Controller
-Refers to the business logic, data stores, and interaction with 3rd party code and APIs.
-In iOS this stems from the UIViewController in iOS
+Refers to the business logic, data stores, and interaction with 3rd party code and APIs.<br>
+In iOS this stems from the UIViewController in iOS<br>
 On Android it should be an independent class that doesn't extend any Android class.
 
 - - - -
 
 ### Pros
-✓ Simple and easy
-✓ Enforced in iOS
+✓ Simple and easy<br>
+✓ Enforced in iOS<br>
 ✓ Recommended and used by Apple
 
 ### Cons
-✗ Not designed to fit in with Android
-✗ Tenancy to put too much login in the Controller class
-✗ Little guidance in how to avoid implementing a _Massive View Controller_ architecture
+✗ Not designed to fit in with Android<br>
+✗ Tenancy to put too much login in the Controller class<br>
+✗ Little guidance in how to avoid implementing a _Massive View Controller_ architecture<br>
 ✗ Scope of business logic defined by Controller classes
 
 ### My opinion
