@@ -1,4 +1,4 @@
-# MVVM
+**Model-View-View Model**
 
 The next and most modern instalment in the MV* architecture patterns
 

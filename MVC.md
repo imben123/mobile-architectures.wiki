@@ -1,6 +1,4 @@
-# MVC
-
-Model-View-Controller
+**Model-View-Controller**
 
 ![](MVC/model_view_controller_2x.png)
 

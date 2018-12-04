@@ -1,6 +1,4 @@
-# MVP
-
-Model-View-Presenter
+**Model-View-Presenter**
 
 Another entry in the MV* architectures! See this great blog post on distinguishing between them [iOS Architecture Patterns – Medium](https://medium.com/ios-os-x-development/ios-architecture-patterns-ecba4c38de52)
 

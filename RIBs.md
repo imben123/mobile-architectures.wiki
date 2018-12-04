@@ -1,6 +1,4 @@
-# RIBs
-
-Router-Interactor-Builder
+**Router-Interactor-Builder**
 
 ![](RIBs/ribs.png)
 
