@@ -30,7 +30,7 @@ This is just the viper name for a model object.<br>
 Entities are dumb and immutable.
 
 #### Router
-The owns the navigation stack, and builds View, Presenter and Interactors linking them up and presenting the view.
+The owns the navigation stack, and builds View, Presenter and Interactors linking them up and presenting the view.<br>
 The router implements a routing interface defined by the presenters so that the presenters can handle user interaction and delegate routing events back to the router.
 
 - - - -

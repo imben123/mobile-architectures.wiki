@@ -30,6 +30,5 @@ Due to the view instantiating the presenter, and doing it's own routing the view
 ✗ No rules around the structure of the business logic. Bad practice could cause this to be hard to test, even though we've isolated the view from it.
 
 ### My opinion
-MPV is a step in the right direction but I still believe it to be too loose, not providing enough structure and guidance to make an easy to use and familiar codebase.
-
+MPV is a step in the right direction but I still believe it to be too loose, not providing enough structure and guidance to make an easy to use and familiar codebase.<br>
 If there was a lot more structural planning behind the Presenter layer, then it would be a very flexible and easy to adopt pattern.

@@ -17,21 +17,21 @@ This architecture was designed to very strictly decouple the UI from the busines
 These handled the routing of the apps by implementing routing interfaces defined by the view controllers. Multiple flow's could be chained by implementing the flow's routing interfaces in a flow controller
 
 #### View and Controller
-Simple UI component
-It will listen to the presenter which would tell the View to display data.
-User interactions are passed to the presenter to handle
+Simple UI component<br>
+It will listen to the presenter which would tell the View to display data.<br>
+User interactions are passed to the presenter to handle<br>
 Routing events (either directly from the UI or from the presenter) are delegated to the routing.
 
 #### Presenter
-Translates data to a view model to be displayed.
+Translates data to a view model to be displayed.<br>
 Handles user actions and determines the action to be performed by the business logic.
 
 #### Interactor
 Acts as the primary interface to the business logic. Doesn't directly interact with components such as API's databases and models.
 
 #### Managers
-Hold's the state of the app and provides it as immutable models.
-When required will perform background tasks such as communicating with an API and database.
+Hold's the state of the app and provides it as immutable models.<br>
+When required will perform background tasks such as communicating with an API and database.<br>
 Also performed parsing and caching of data.
 
 - - - -
@@ -48,3 +48,4 @@ Also performed parsing and caching of data.
 
 ### My Opinion
 We wouldn't want to use this as it's not designed for our purpose, but it's an example of how you can adapt common architectures such as VIPER to suite your own needs.
+

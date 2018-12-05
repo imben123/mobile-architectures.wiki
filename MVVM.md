@@ -8,7 +8,7 @@ This is very similar to MVP in that;
 * MVVM treats the view and controller as the View
 * There is no tight coupling between the View and the Model
 
-The main difference is the direction of the flow of logic.
+The main difference is the direction of the flow of logic.<br>
 In MVP the presenter will do business logic and then tell the view to display it, whereas in MVVM the view binds to the View Model, listening for events on which it will update it's display.
 
 This allows first for some decoupling between the view and view model. The view can define an interface which would include observables to **bind** to, as well as observers to handle the user interaction. The View can receive the View Model as an injected dependancy decoupling them.
